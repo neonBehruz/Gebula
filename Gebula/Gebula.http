@@ -1,0 +1,6 @@
+@Gebula_HostAddress = http://localhost:5077
+
+GET {{Gebula_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

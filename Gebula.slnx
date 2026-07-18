@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Gebula.Data/Gebula.Data.csproj" />
+  <Project Path="Gebula.Domain/Gebula.Domain.csproj" />
+  <Project Path="Gebula/Gebula.WebApi.csproj" />
+</Solution>
