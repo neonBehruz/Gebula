@@ -1,5 +1,6 @@
-
 using Gebula.Data.Context;
+using Gebula.Data.IRepositories;
+using Gebula.Data.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
@@ -14,7 +15,7 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 {
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"));
 });
-
+builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
 
 // Add Scalar services
 var app = builder.Build();
